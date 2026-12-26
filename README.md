@@ -1,4 +1,28 @@
-# GitHub Repository Bootstrap
+# RetentionUpliftMesh
+
+**Status: candidate — product readiness is deferred.**
+
+RetentionUpliftMesh is a proposed customer-retention decisioning capability focused on estimating the incremental effect of individual interventions, optimizing incentive and channel choices, and measuring retention uplift rather than relying only on churn prediction. Consumer products are expected to own their intervention policies.
+
+This repository is a prepared engineering foundation only. It does not estimate causal uplift, assign experiments, recommend incentives, contact customers, or change retention policies. No customer event data, experiment registry, intervention catalogue, benchmark, or production integration is connected.
+
+## Product readiness boundary
+
+Product implementation remains deferred until the project has:
+- A named accountable owner and direct evidence for distinct buyers/users and validated retention workflows.
+- A precise domain boundary against Data-to-Decision Copilot, customer analytics, experimentation, event analytics, and lifecycle marketing platforms.
+- A documented separation between uplift estimation and intervention policy ownership; no autonomous customer contact or incentive issuance.
+- Lawful data rights, purpose limitation, privacy, consent/preferences, identity resolution, tenant isolation, retention/deletion, access controls, and audit.
+- Experiment design contracts for randomization, holdouts, interference, eligibility, exposure, contamination, attribution windows, and sample-ratio mismatch.
+- Causal estimand definitions, baselines, confidence intervals, calibration, heterogeneous treatment-effect evaluation, and explicit limits on observational inference.
+- Permissioned representative datasets, leakage checks, offline/online consistency, reproducible evaluation, bias analysis, and security testing.
+- Evidence of non-overlap with shared analytics/entity/experimentation/event/evaluation capabilities and an approved distribution/support/naming strategy.
+
+**Naming status:** RetentionUpliftMesh is provisional and not legally or commercially cleared.
+
+Do not use this repository to make customer-level decisions, send messages, grant incentives, or claim retention uplift. No causal validity, revenue impact, or production outcome is claimed.
+
+---
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
