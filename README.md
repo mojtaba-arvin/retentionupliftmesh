@@ -42,7 +42,7 @@ The authorization to create and document this repository is separate from produc
 
 ## Inherited repository engineering baseline (not product capabilities)
 
-The sections below document the public GitHub Repository Bootstrap baseline retained in this destination. They describe repository creation, safe baseline maintenance, agent guidance, and repository operations—not RotatingAssetHealthMesh product features or implementation claims.
+The sections below document the public GitHub Repository Bootstrap baseline retained in this destination. They describe repository creation, safe baseline maintenance, agent guidance, and repository operations—not RetentionUpliftMesh product features or implementation claims.
 
 The public Bootstrap source supports GitHub's **Use this template** flow. This destination is not the Bootstrap source template. **Template enabled** refers to the public source repository's template setting; this destination is a consumer repository, not the source template.
 
